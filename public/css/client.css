@@ -1,0 +1,23 @@
+/* Feuille de style provisoire : juste assez pour lire les pages.
+   La vraie mise en forme viendra à l'étape suivante. Les classes (.carte, .bouton, .pastille…) sont déjà en place dans les vues. */
+body { font-family: sans-serif; margin: 0; }
+.entete { display: flex; justify-content: space-between; padding: 1rem; border-bottom: 1px solid #ccc; }
+.menu a, .menu button { margin-left: 1rem; }
+.contenu { max-width: 960px; margin: 1rem auto; padding: 0 1rem; }
+.droite { text-align: right; }
+.tableau { width: 100%; border-collapse: collapse; }
+.tableau td, .tableau th { border-bottom: 1px solid #ddd; padding: .4rem; }
+.formulaire label { display: block; margin: .6rem 0; }
+.formulaire-en-ligne { display: inline; }
+.alerte { padding: .6rem; margin: .6rem 0; border: 1px solid #aaa; }
+.alerte-succes { background: #e6f6e6; } .alerte-erreur { background: #fbe6e6; } .alerte-info { background: #e8f0fb; }
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.carte { border: 1px solid #ccc; padding: .8rem; }
+.pastille { padding: .1rem .5rem; border: 1px solid #999; border-radius: 1rem; font-size: .85rem; }
+.lien { background: none; border: none; color: #06c; cursor: pointer; text-decoration: underline; }
+
+/* Pagination du catalogue (partials/pagination.blade.php) */
+.pagination { display: flex; flex-wrap: wrap; gap: .35rem; margin: 1rem 0; }
+.pagination a, .pagination span { padding: .3rem .65rem; border: 1px solid #ccc; border-radius: 4px; }
+.pagination .courante { background: #333; color: #fff; }
+.pagination .desactive, .pagination .points { color: #888; border-color: transparent; }

@@ -1,0 +1,33 @@
+/* Complément visuel pour le catalogue, les formulaires et les paramètres NST SARL.
+   À ajouter à la fin de public/css/gestion.css. */
+.titre-section { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; margin-bottom:1rem; }
+.titre-section h1 { margin-bottom:.25rem; }
+.texte-secondaire { color:var(--c-discret); font-size:.9rem; }
+.formulaire-carte { max-width:900px; }
+.grille-formulaire { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 1.25rem; }
+.champ-formulaire { min-width:0; display:flex; flex-direction:column; gap:.4rem; }
+.champ-formulaire label { font-weight:600; font-size:.9rem; }
+.champ-formulaire input:not([type=checkbox]):not([type=file]),
+.champ-formulaire select { width:100%; min-height:42px; }
+.champ-formulaire small { line-height:1.45; }
+.champ-large { grid-column:1/-1; }
+.case-formulaire { display:flex!important; flex-direction:row; align-items:center; gap:.55rem; }
+.case-formulaire input { width:auto; }
+.barre-actions { display:flex; align-items:center; gap:.65rem; flex-wrap:wrap; margin-top:1.25rem; }
+.bouton-secondaire { display:inline-flex; align-items:center; justify-content:center; padding:.58rem .9rem; border:1px solid var(--c-bordure); border-radius:7px; background:#fff; color:var(--c-texte); font-weight:600; cursor:pointer; }
+.bouton-secondaire:hover { background:var(--c-principale-claire); text-decoration:none; }
+.actions-tableau { white-space:nowrap; }
+.actions-tableau form { display:inline; margin-left:.5rem; }
+.lien-danger,.lien-action { border:0; background:none; padding:0; color:var(--c-erreur); font:inherit; cursor:pointer; }
+.lien-action { color:var(--c-succes); }
+.lien-danger:hover,.lien-action:hover { text-decoration:underline; }
+.table-catalogue td { vertical-align:middle; }
+.photo-article { width:64px; height:56px; object-fit:cover; border-radius:8px; border:1px solid var(--c-bordure); background:#f8fafc; display:block; }
+.photo-article-vide { display:flex; align-items:center; justify-content:center; color:var(--c-discret); }
+.designation-article { min-width:180px; font-weight:600; }
+.montant-tableau { white-space:nowrap; font-weight:600; font-variant-numeric:tabular-nums; }
+.apercu-photo-formulaire { margin:.35rem 0; }
+.apercu-photo-formulaire img { width:150px; height:120px; object-fit:contain; border:1px solid var(--c-bordure); border-radius:8px; padding:.35rem; background:#fff; }
+.apercu-identite { display:block; max-width:220px; max-height:130px; object-fit:contain; margin:.5rem 0; padding:.5rem; border:1px solid var(--c-bordure); border-radius:8px; background:#fff; }
+.apercu-logo { max-width:260px; }
+@media(max-width:700px) { .grille-formulaire { grid-template-columns:1fr; } .champ-large { grid-column:auto; } .titre-section { align-items:flex-start; } }
