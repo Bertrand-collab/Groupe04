@@ -1,0 +1,46 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AdresseController;
+use App\Http\Controllers\ArticleController;
+use App\Http\Controllers\AvoirController;
+use App\Http\Controllers\ClientController;
+use App\Http\Controllers\ComptePaiementController;
+use App\Http\Controllers\CompteurController;
+use App\Http\Controllers\DevisController;
+use App\Http\Controllers\DocumentController;
+use App\Http\Controllers\EntrepriseController;
+use App\Http\Controllers\FactureController;
+use App\Http\Controllers\FamilleController;
+use App\Http\Controllers\JournalController;
+use App\Http\Controllers\LigneController;
+use App\Http\Controllers\LigneMoController;
+use App\Http\Controllers\ReglementController;
+use App\Http\Controllers\SectionController;
+use App\Http\Controllers\TauxTvaController;
+use App\Http\Controllers\TelephoneController;
+use App\Http\Controllers\UniteController;
+use App\Http\Controllers\UserController;
+use App\Http\Controllers\UtilisateurController;
+
+Route::apiResource('adresses', AdresseController::class);
+Route::apiResource('articles', ArticleController::class);
+Route::apiResource('avoirs', AvoirController::class);
+Route::apiResource('clients', ClientController::class);
+Route::apiResource('compte-paiements', ComptePaiementController::class);
+Route::apiResource('compteurs', CompteurController::class);
+Route::apiResource('devis', DevisController::class);
+Route::apiResource('documents', DocumentController::class);
+Route::apiResource('entreprises', EntrepriseController::class);
+Route::apiResource('factures', FactureController::class);
+Route::apiResource('familles', FamilleController::class);
+Route::apiResource('journaux', JournalController::class);
+Route::apiResource('lignes', LigneController::class);
+Route::apiResource('ligne-mos', LigneMoController::class);
+Route::apiResource('reglements', ReglementController::class);
+Route::apiResource('sections', SectionController::class);
+Route::apiResource('taux-tvas', TauxTvaController::class);
+Route::apiResource('telephones', TelephoneController::class);
+Route::apiResource('unites', UniteController::class);
+Route::apiResource('users', UserController::class);
+Route::apiResource('utilisateurs', UtilisateurController::class);
